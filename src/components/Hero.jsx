@@ -9,7 +9,7 @@ const Hero = () => {
   return (
     <div className="relative" id="home">
       <div className="bg-dark py-12 lg:py-20 mb-12" style={{
-        background: 'linear-gradient(rgba(15, 23, 43, .9), rgba(15, 23, 43, .9)), url(/img/bg-hero.jpg)',
+        background: 'linear-gradient(rgba(15, 23, 43, .9), rgba(15, 23, 43, .9)), url(/images/bg-hero.jpg)',
         backgroundPosition: 'center center',
         backgroundRepeat: 'no-repeat',
         backgroundSize: 'cover'
@@ -42,7 +42,7 @@ const Hero = () => {
               </div>
             </div>
             <div className="lg:w-1/2 text-center lg:text-right overflow-hidden">
-              <img className="max-w-full h-auto hero-img-rotate" src="/img/hero.png" alt="Restaurant Hero" />
+              <img className="max-w-full h-auto hero-img-rotate" src="/images/hero.png" alt="Restaurant Hero" />
             </div>
           </div>
         </div>

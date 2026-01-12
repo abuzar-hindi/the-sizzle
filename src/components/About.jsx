@@ -6,16 +6,16 @@ const About = () => {
           <div className="lg:w-1/2">
             <div className="grid grid-cols-2 gap-3">
               <div className="text-left">
-                <img className="w-full h-auto rounded" src="/img/about-1.jpg" alt="About" />
+                <img className="w-full h-auto rounded" src="/images/about-1.jpg" alt="About" />
               </div>
               <div className="text-left">
-                <img className="w-3/4 h-auto rounded mt-[25%]" src="/img/about-2.jpg" alt="About" />
+                <img className="w-3/4 h-auto rounded mt-[25%]" src="/images/about-2.jpg" alt="About" />
               </div>
               <div className="text-right">
-                <img className="w-3/4 h-auto rounded ml-auto" src="/img/about-3.jpg" alt="About" />
+                <img className="w-3/4 h-auto rounded ml-auto" src="/images/about-3.jpg" alt="About" />
               </div>
               <div className="text-right">
-                <img className="w-full h-auto rounded" src="/img/about-4.jpg" alt="About" />
+                <img className="w-full h-auto rounded" src="/images/about-4.jpg" alt="About" />
               </div>
             </div>
           </div>

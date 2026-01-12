@@ -1,17 +1,17 @@
 const Gallery = () => {
   const galleryImages = [
-    '/img/about-1.jpg',
-    '/img/about-2.jpg',
-    '/img/about-3.jpg',
-    '/img/about-4.jpg',
-    '/img/menu-1.jpg',
-    '/img/menu-2.jpg',
-    '/img/menu-3.jpg',
-    '/img/menu-4.jpg',
-    '/img/menu-5.jpg',
-    '/img/menu-6.jpg',
-    '/img/menu-7.jpg',
-    '/img/menu-8.jpg'
+    '/images/about-1.jpg',
+    '/images/about-2.jpg',
+    '/images/about-3.jpg',
+    '/images/about-4.jpg',
+    '/images/menu-1.jpg',
+    '/images/menu-2.jpg',
+    '/images/menu-3.jpg',
+    '/images/menu-4.jpg',
+    '/images/menu-5.jpg',
+    '/images/menu-6.jpg',
+    '/images/menu-7.jpg',
+    '/images/menu-8.jpg'
   ]
 
   return (

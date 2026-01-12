@@ -5,34 +5,34 @@ const Menu = () => {
 
   const menuItems = {
     breakfast: [
-      { name: 'Continental Breakfast', price: '₹250', description: 'Fresh bread, eggs, juice, and coffee', image: '/img/menu-1.jpg' },
-      { name: 'Pancakes with Syrup', price: '₹180', description: 'Fluffy pancakes served with maple syrup', image: '/img/menu-2.jpg' },
-      { name: 'Masala Dosa', price: '₹120', description: 'Crispy dosa with potato masala and sambar', image: '/img/menu-3.jpg' },
-      { name: 'Poha & Jalebi', price: '₹90', description: 'Traditional breakfast with sweet jalebi', image: '/img/menu-4.jpg' },
-      { name: 'Egg Bhurji', price: '₹150', description: 'Spiced scrambled eggs with toast', image: '/img/menu-5.jpg' },
-      { name: 'Aloo Paratha', price: '₹100', description: 'Stuffed paratha with butter and curd', image: '/img/menu-6.jpg' },
-      { name: 'Sandwich Platter', price: '₹200', description: 'Grilled sandwich with french fries', image: '/img/menu-7.jpg' },
-      { name: 'Fresh Fruit Bowl', price: '₹160', description: 'Assorted seasonal fruits', image: '/img/menu-8.jpg' }
+      { name: 'Continental Breakfast', price: '₹250', description: 'Fresh bread, eggs, juice, and coffee', image: '/images/menu-1.jpg' },
+      { name: 'Pancakes with Syrup', price: '₹180', description: 'Fluffy pancakes served with maple syrup', image: '/images/menu-2.jpg' },
+      { name: 'Masala Dosa', price: '₹120', description: 'Crispy dosa with potato masala and sambar', image: '/images/menu-3.jpg' },
+      { name: 'Poha & Jalebi', price: '₹90', description: 'Traditional breakfast with sweet jalebi', image: '/images/menu-4.jpg' },
+      { name: 'Egg Bhurji', price: '₹150', description: 'Spiced scrambled eggs with toast', image: '/images/menu-5.jpg' },
+      { name: 'Aloo Paratha', price: '₹100', description: 'Stuffed paratha with butter and curd', image: '/images/menu-6.jpg' },
+      { name: 'Sandwich Platter', price: '₹200', description: 'Grilled sandwich with french fries', image: '/images/menu-7.jpg' },
+      { name: 'Fresh Fruit Bowl', price: '₹160', description: 'Assorted seasonal fruits', image: '/images/menu-8.jpg' }
     ],
     lunch: [
-      { name: 'Thali Special', price: '₹350', description: 'Complete thali with dal, sabzi, rice, and roti', image: '/img/menu-1.jpg' },
-      { name: 'Biryani Combo', price: '₹400', description: 'Fragrant biryani with raita and salad', image: '/img/menu-2.jpg' },
-      { name: 'North Indian Thali', price: '₹380', description: 'Delicious north Indian specialties', image: '/img/menu-3.jpg' },
-      { name: 'South Indian Meals', price: '₹320', description: 'Traditional south Indian meal', image: '/img/menu-4.jpg' },
-      { name: 'Veg Curry & Rice', price: '₹280', description: 'Mixed vegetable curry with steamed rice', image: '/img/menu-5.jpg' },
-      { name: 'Paneer Tikka', price: '₹320', description: 'Grilled paneer with mint chutney', image: '/img/menu-6.jpg' },
-      { name: 'Rajma Chawal', price: '₹240', description: 'Kidney beans curry with rice', image: '/img/menu-7.jpg' },
-      { name: 'Chole Bhature', price: '₹260', description: 'Spicy chickpeas with fluffy bhature', image: '/img/menu-8.jpg' }
+      { name: 'Thali Special', price: '₹350', description: 'Complete thali with dal, sabzi, rice, and roti', image: '/images/menu-1.jpg' },
+      { name: 'Biryani Combo', price: '₹400', description: 'Fragrant biryani with raita and salad', image: '/images/menu-2.jpg' },
+      { name: 'North Indian Thali', price: '₹380', description: 'Delicious north Indian specialties', image: '/images/menu-3.jpg' },
+      { name: 'South Indian Meals', price: '₹320', description: 'Traditional south Indian meal', image: '/images/menu-4.jpg' },
+      { name: 'Veg Curry & Rice', price: '₹280', description: 'Mixed vegetable curry with steamed rice', image: '/images/menu-5.jpg' },
+      { name: 'Paneer Tikka', price: '₹320', description: 'Grilled paneer with mint chutney', image: '/images/menu-6.jpg' },
+      { name: 'Rajma Chawal', price: '₹240', description: 'Kidney beans curry with rice', image: '/images/menu-7.jpg' },
+      { name: 'Chole Bhature', price: '₹260', description: 'Spicy chickpeas with fluffy bhature', image: '/images/menu-8.jpg' }
     ],
     dinner: [
-      { name: 'Butter Chicken', price: '₹450', description: 'Creamy butter chicken with naan', image: '/img/menu-1.jpg' },
-      { name: 'Dal Makhani', price: '₹280', description: 'Rich and creamy black lentils', image: '/img/menu-2.jpg' },
-      { name: 'Paneer Butter Masala', price: '₹380', description: 'Creamy paneer in tomato gravy', image: '/img/menu-3.jpg' },
-      { name: 'Mix Veg Curry', price: '₹300', description: 'Assorted vegetables in flavorful gravy', image: '/img/menu-4.jpg' },
-      { name: 'Garlic Naan', price: '₹80', description: 'Fresh garlic naan from tandoor', image: '/img/menu-5.jpg' },
-      { name: 'Malai Kofta', price: '₹360', description: 'Creamy koftas in rich gravy', image: '/img/menu-6.jpg' },
-      { name: 'Kadhai Paneer', price: '₹340', description: 'Paneer cooked in kadhai style', image: '/img/menu-7.jpg' },
-      { name: 'Veg Biryani', price: '₹320', description: 'Fragrant vegetable biryani', image: '/img/menu-8.jpg' }
+      { name: 'Butter Chicken', price: '₹450', description: 'Creamy butter chicken with naan', image: '/images/menu-1.jpg' },
+      { name: 'Dal Makhani', price: '₹280', description: 'Rich and creamy black lentils', image: '/images/menu-2.jpg' },
+      { name: 'Paneer Butter Masala', price: '₹380', description: 'Creamy paneer in tomato gravy', image: '/images/menu-3.jpg' },
+      { name: 'Mix Veg Curry', price: '₹300', description: 'Assorted vegetables in flavorful gravy', image: '/images/menu-4.jpg' },
+      { name: 'Garlic Naan', price: '₹80', description: 'Fresh garlic naan from tandoor', image: '/images/menu-5.jpg' },
+      { name: 'Malai Kofta', price: '₹360', description: 'Creamy koftas in rich gravy', image: '/images/menu-6.jpg' },
+      { name: 'Kadhai Paneer', price: '₹340', description: 'Paneer cooked in kadhai style', image: '/images/menu-7.jpg' },
+      { name: 'Veg Biryani', price: '₹320', description: 'Fragrant vegetable biryani', image: '/images/menu-8.jpg' }
     ]
   }
 

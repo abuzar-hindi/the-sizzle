@@ -115,7 +115,7 @@ The design maintains the exact visual appearance of the original Restoran templa
 
 ## 📝 Notes
 
-- All images are stored in the `public/img/` directory
+- All images are stored in the `public/images/` directory
 - The contact form currently shows an alert on submission (backend integration can be added)
 - WhatsApp button opens a chat with a pre-filled message
 - Call Now buttons use `tel:` links for mobile devices

@@ -23,7 +23,7 @@ function App() {
       {showBackToTop && (
         <button 
           onClick={scrollToTop} 
-          className="fixed bottom-12 right-12 bg-primary text-white w-12 h-12 flex items-center justify-center hover:opacity-90 transition-opacity duration-500 z-50"
+          className="fixed bottom-6 right-6 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center hover:opacity-90 transition-opacity duration-500 z-50"
         >
           <i className="bi bi-arrow-up"></i>
         </button>
